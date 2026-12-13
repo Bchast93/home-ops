@@ -18,7 +18,7 @@ spec:
           app:
             image:
               repository: docker.io/jesec/flood
-              tag: 4.16.4@sha256:72bdc95ff160e1f6b8ad72c171eff53f0bab8aa651389ca710ffff170278390a
+              tag: 4.17.1@sha256:46cc67e758b9f9cb311bf3fe1f36a8643f006f28d75e596357757d8a66a55e15
             env:
               TZ: "${TIMEZONE}"
               FLOOD_OPTION_noauth: "true"
