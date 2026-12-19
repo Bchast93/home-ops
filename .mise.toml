@@ -24,7 +24,7 @@ _.python.venv = { path = "{{config_root}}/.venv", create = true }
 "aqua:mikefarah/yq" = "4.55.1"
 "aqua:siderolabs/talos" = "1.14.8"
 "aqua:yannh/kubeconform" = "0.8.0"
-"pipx" = "1.21.8"
+"pipx" = "1.22.0"
 "pipx:makejinja" = "2.9.2"
 "pipx:pre-commit" = "4.7.0"
 "pipx:flux-local" = "latest"
